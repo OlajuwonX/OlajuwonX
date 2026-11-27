@@ -42,7 +42,6 @@ I don't believe in knowing everything. I believe in being curious enough to figu
 - TypeScript
 - JavaScript
 - Tailwind CSS
-- NativeWind
 
 **State Management & Data Fetching**
 - Zustand
@@ -59,6 +58,7 @@ I don't believe in knowing everything. I believe in being curious enough to figu
 
 **Cloud, Infrastructure & Deployment**
 - AWS
+- Azure
 - Vercel
 - Cloudflare
 - GitHub Actions
